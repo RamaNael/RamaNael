@@ -1,8 +1,12 @@
 # Hi, I'm Rama 👋
 
-### Junior Flutter Developer
+### Junior Flutter Developer | GIS Enthusiast
 
-I'm a Flutter developer with hands-on experience building mobile applications using Flutter, Dart, and Firebase.
+I'm a Flutter developer with hands-on experience building cross-platform mobile applications using Flutter, Dart, and Firebase.
+
+I also have foundational knowledge of GIS and Esri technologies, including ArcGIS Pro, ArcGIS Online, spatial analysis, geographic data management, and interactive mapping applications.
+
+I'm interested in combining mobile application development with GIS technologies to build interactive, location-based solutions.
 
 ## 🛠️ Tech Stack
 
@@ -12,8 +16,17 @@ I'm a Flutter developer with hands-on experience building mobile applications us
 * REST APIs
 * State Management
 * Git & GitHub
+* ArcGIS Pro
+* ArcGIS Online
+* ArcGIS Maps SDK for Flutter
+* ArcGIS REST Services
+* GIS & Spatial Analysis
 
 ## 📱 Projects
+
+* [Flutter ArcGIS Map Demo](https://github.com/RamaNael/flutter-arcgis-map-demo)
+
+  An interactive GIS mobile application built with Flutter and the official ArcGIS Maps SDK for Flutter, featuring Esri basemaps, ArcGIS REST services integration, feature layers, interactive feature identification, and geographic attribute display.
 
 * [Grocerio – Grocery E-Commerce App](https://github.com/RamaNael/grocerio-customer-app)
 
