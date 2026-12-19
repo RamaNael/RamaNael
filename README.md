@@ -1,6 +1,6 @@
 # Hi, I'm Rama 👋
 
-### Junior Flutter Developer | GIS Enthusiast
+### Junior Flutter Developer | GIS Specialist
 
 I'm a Flutter developer with hands-on experience building cross-platform mobile applications using Flutter, Dart, and Firebase.
 
